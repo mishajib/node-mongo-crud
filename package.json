@@ -6,7 +6,7 @@
   "author": "MI SHAJIB",
   "license": "MIT",
   "scripts": {
-    "start": "nodemon app.js"
+    "start": "node init && nodemon app.js"
   },
   "dependencies": {
     "connect-flash": "^0.1.1",
